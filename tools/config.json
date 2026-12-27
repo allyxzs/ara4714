@@ -1,0 +1,33 @@
+{
+ "n": 4714,
+ "name": "Acting Curator",
+ "function": "acting curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "proscenium",
+ "port": 47140,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (rehearsals)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 34 a24 26 0 1 0 8 34 M92 34 a24 26 0 1 1 -8 34\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><circle cx=\"42\" cy=\"52\" r=\"4\" fill=\"#ffb703\"/><circle cx=\"78\" cy=\"52\" r=\"4\" fill=\"#ffb703\"/><path d=\"M36 72 q8 7 16 0 M68 72 q8 -7 16 0\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
